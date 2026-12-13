@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RENOVACARBON</title>
+<meta name="description" content="RENOVACARBON LLC builds page-traced, AI-assisted validation of regulated energy and environmental filings: permit completeness, coal-ash monitoring records and geothermal data.">
+<link rel="canonical" href="https://renovacarbonenergy.com/">
+<style>
+  :root {
+    --bg: #fbfaf7; --text: #1d2327; --muted: #5b6670; --rule: #e3e0d8;
+    --accent: #b5462a; --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15191c; --text: #e8e6e1; --muted: #9aa4ad; --rule: #2b3236;
+            --accent: #e07a5a; --card: #1b2024; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 800px; margin: 0 auto; padding: 56px 16px 40px; }
+  .brand { font-weight: 700; letter-spacing: 0.08em; font-size: 15px; color: var(--accent); }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.2; margin: 14px 0 18px; }
+  .lede { font-size: 19px; color: var(--muted); margin: 0 0 40px; }
+  h2 { font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted);
+       margin: 44px 0 14px; padding-top: 22px; border-top: 1px solid var(--rule); }
+  h3 { font-size: 18px; margin: 0 0 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 16px 18px; }
+  .card strong { display: block; margin-bottom: 4px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .line { margin: 0 0 22px; }
+  .line p { margin: 0; }
+  .steps { padding-left: 20px; margin: 0; }
+  .steps li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  footer { max-width: 800px; margin: 0 auto; padding: 24px 16px 48px; color: var(--muted); font-size: 14px;
+           border-top: 1px solid var(--rule); }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">RENOVACARBON</div>
+  <h1>Getting regulated energy and environmental records right</h1>
+  <p class="lede">We build software that checks permit applications and compliance monitoring records before they
+  are filed: whether every required item is there, whether the numbers are consistent, and where on which page each
+  one comes from.</p>
+
+  <h2>What we do</h2>
+  <p>Energy projects and the facilities that serve them file large, document-heavy records with regulators:
+  license applications, groundwater monitoring reports, well records. Missing items trigger deficiency letters
+  and months of delay; wrong values change compliance decisions. Our approach separates <em>reading</em> from
+  <em>deciding</em>. AI agents locate and extract the required content; versioned, coded rules decide whether each
+  item is present, missing or inconsistent; a verifier re-reads every flag on its source page; and a domain expert
+  reviews the result. Every finding is traced to the page it came from.</p>
+
+  <h2>Where we apply it</h2>
+  <div class="line">
+    <h3>Permit completeness for hydropower, solar and wind</h3>
+    <p>Software that compiles each permit's required contents from the rule text and tracks an application's
+    completeness before filing, so fewer applications come back with deficiency letters.</p>
+  </div>
+  <div class="line">
+    <h3>Coal-ash and landfill groundwater records</h3>
+    <p>Pre-filing quality assurance for groundwater monitoring and corrective-action reports: recomputing
+    statistical limits from report inputs and checking chemistry, units and sample identity. The same validated
+    records build a page-traced national inventory of coal combustion residual units for beneficial use and
+    co-product developers.</p>
+  </div>
+  <div class="line">
+    <h3>Geothermal reservoir temperature</h3>
+    <p>A page-traced benchmark that pairs measured reservoir temperatures with fluid chemistry, and an engine that
+    runs and checks classical and multicomponent geothermometers, tested on fields held out from development.</p>
+  </div>
+
+  <h2>How we work</h2>
+  <div class="grid">
+    <div class="card"><strong>Tested before claimed</strong>
+      <p>Methods are tested against free alternatives on data they were not built on, with pass rules fixed in
+      advance. Failures are reported alongside successes.</p></div>
+    <div class="card"><strong>Traceable</strong>
+      <p>Every extracted value and every flag points to its source document and page, so it can be audited.</p></div>
+    <div class="card"><strong>Human in the loop</strong>
+      <p>Agents read, code decides, and a qualified reviewer signs off. Uncertain items are routed for review,
+      not guessed.</p></div>
+  </div>
+
+  <h2>Status</h2>
+  <p>Research and development stage. We are seeking pilot partners among environmental consultants, utility
+  compliance teams, licensing consultants and geothermal developers, and research collaborators.</p>
+
+  <h2>Contact</h2>
+  <p>RENOVACARBON LLC<br>
+  Frisco, Texas<br>
+  <a href="mailto:info@renovacarbonenergy.com">info@renovacarbonenergy.com</a></p>
+</main>
+<footer>© 2026 RENOVACARBON LLC · Delaware limited liability company</footer>
+</body>
+</html>
